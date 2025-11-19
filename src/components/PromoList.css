@@ -1,0 +1,16 @@
+.promo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.no-results {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+}
+
+.no-results p {
+  font-size: 16px;
+}
+
