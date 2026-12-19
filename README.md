@@ -1,6 +1,12 @@
-# PROMO - Site de Promoções Amazon e Mercado Livre
+# 🏷️ Promo: promoções da Amazon e do Mercado Livre
 
-Site React.js para exibir promoções da Amazon e Mercado Livre com direcionamento de links de afiliados.
+Site em React que reúne **promoções da Amazon e do Mercado Livre** e já direciona cada oferta com o **link de afiliado**. Os produtos do Mercado Livre são buscados automaticamente pela API pública.
+
+**🔗 Ver online: [cupom-lemon.vercel.app](https://cupom-lemon.vercel.app)**
+
+![React](https://img.shields.io/badge/React-18-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/deploy-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ## 🚀 Como executar
 
